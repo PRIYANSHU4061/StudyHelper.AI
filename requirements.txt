@@ -1,0 +1,89 @@
+# ================================
+# LLM & LangChain
+# ================================
+langchain
+langchain-community
+langchain-core
+langchain-openai
+langchain-huggingface
+langchain-text-splitters
+
+# If using Mistral
+langchain-mistralai
+mistralai
+
+# ================================
+# Embedding Models
+# ================================
+sentence-transformers
+transformers
+torch
+
+# ================================
+# Vector Database
+# ================================
+faiss-cpu
+
+# Alternative vector DBs (optional)
+chromadb
+#pinecone-client
+# weaviate-client
+
+# ================================
+# Document Loaders
+# ================================
+pypdf
+pymupdf
+python-docx
+unstructured
+python-pptx
+openpyxl
+pandas
+
+# OCR (Optional)
+pytesseract
+Pillow
+
+# ================================
+# Tokenization
+# ================================
+tiktoken
+
+# ================================
+# API Framework
+# ================================
+fastapi
+uvicorn
+python-multipart
+
+# ================================
+# Environment Variables
+# ================================
+python-dotenv
+
+# ================================
+# Utilities
+# ================================
+numpy
+requests
+tqdm
+
+# ================================
+# Optional Logging
+# ================================
+loguru
+
+# ================================
+# Optional Reranker
+# ================================
+rank-bm25
+
+# ================================
+# Frontend
+# ================================
+streamlit
+
+# ================================
+# Validation
+# ================================
+pydantic
